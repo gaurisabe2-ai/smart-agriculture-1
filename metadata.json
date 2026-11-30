@@ -1,0 +1,6 @@
+{
+  "name": "KrishiSetu — Smart Farming Awareness App",
+  "description": "Bilingual Marathi and English agriculture awareness and assistance platform with live weather forecasts, crop guides, smart farming technology, AI leaf disease detection, government schemes, and farmer feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
